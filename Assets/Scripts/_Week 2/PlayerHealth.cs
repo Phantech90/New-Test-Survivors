@@ -3,6 +3,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
 using TMPro;
+using Unity.VisualScripting;
 
 public class PlayerHealth : MonoBehaviour
 {
@@ -68,7 +69,6 @@ public class PlayerHealth : MonoBehaviour
         currentHP = maxHP;
 
         Debug.Log("Player health is currently " +  currentHP + "/" + maxHP);
-
 
 
         if (movement == null)

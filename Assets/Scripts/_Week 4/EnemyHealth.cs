@@ -20,8 +20,7 @@ public class EnemyHealth : MonoBehaviour
     public PlayerKills playerKills;
 
     [Header("Coin Drops")]
-    public GameObject coinPrefab;
-    public int coinsToDrop = 1;
+    public GameObject[] pickupPrefab;
 
     [Range(0f, 1f)]
     public float coinDropChance = 0.5f;
@@ -264,16 +263,6 @@ public class EnemyHealth : MonoBehaviour
 
     private void DropCoins()
     {
-        if (coinPrefab == null)
-        {
-            return;
-        }
-
-        if (coinsToDrop <= 0)
-        {
-            return;
-        }
-
         // Generate a random value between 0 and 1.
         float roll = Random.Range(0, 1);
 
@@ -290,18 +279,19 @@ public class EnemyHealth : MonoBehaviour
         }
 
         // Create the requested number of coins.
-        for (int i = 0; i < coinsToDrop; i++)
-        {
-            Vector2 offset = Random.insideUnitCircle * coinSpreadRadius;
+     
+        Vector2 offset = Random.insideUnitCircle * coinSpreadRadius;
 
-            Vector3 spawnPosition = transform.position + (Vector3)offset;
+        Vector3 spawnPosition = transform.position + (Vector3)offset;
 
-            Instantiate(coinPrefab, spawnPosition, Quaternion.identity);
-        }
+        int itemChoice = Random.Range(0, 1);
+
+        Instantiate(pickupPrefab[itemChoice], spawnPosition, Quaternion.identity);
+
 
         if (showDebugLogs == true)
         {
-            Debug.Log("EnemyHealth (" + name + "): Dropped " + coinsToDrop + " coin(s).");
+            Debug.Log("EnemyHealth (" + name + "): Dropped " + pickupPrefab[itemChoice].name);
         }
     }
 

@@ -15,6 +15,7 @@ public class PlayerMovement : MonoBehaviour
     [Header("Animation")]
     public Animator animator;
     public string isMovingParameter = "isMoving";
+    public ParticleSystem fireTrail;
 
     [Header("Weapons")]
     public bool[] hasWeapon;
@@ -61,6 +62,11 @@ public class PlayerMovement : MonoBehaviour
         {
             CheckWeapon(i);
         }
+        if (fireTrail == null)
+        {
+            fireTrail = GetComponent<ParticleSystem>();
+        }
+        fireTrail.Stop();
     }
 
     private void Update()
@@ -77,6 +83,13 @@ public class PlayerMovement : MonoBehaviour
         else
         {
             dashLengthTime -= Time.deltaTime;
+        }
+        if (!fireTrail.isPlaying)
+        {
+            if (dashTimer <= 0 && hasWeapon[3])
+            {
+                fireTrail.Play();
+            }
         }
 
     }
@@ -123,7 +136,7 @@ public class PlayerMovement : MonoBehaviour
         {
             moveInput = moveInput.normalized;
         }
-        if (Keyboard.current.shiftKey.isPressed && dashTimer <= 0)
+        if (Keyboard.current.shiftKey.isPressed && dashTimer <= 0 && hasWeapon[3])
         {
             dashTimer = dashCooldown;
             dashLengthTime = dashLength;
@@ -141,12 +154,15 @@ public class PlayerMovement : MonoBehaviour
             if (fireDash)
             {
                 rb.AddForce(moveInput * dashSpeed, ForceMode2D.Impulse);
+
                 fireDash = false;
             }
         }
         // else if dashing and dash length is negative, reset dashing to false
         else if (dashing && dashLengthTime <= 0)
         {
+            fireTrail.Stop();
+
             dashing = false;
         }
         // if false, apply typical force

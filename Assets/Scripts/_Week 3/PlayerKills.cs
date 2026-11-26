@@ -124,7 +124,7 @@ public class PlayerKills : MonoBehaviour
         {
             // Display the player's total kills
             // on the Game Over screen.
-            gameOverKillsText.SetText("Final score is " + currentKills);
+            gameOverKillsText.SetText("Total dismantled: " + currentKills);
 
         }
     }

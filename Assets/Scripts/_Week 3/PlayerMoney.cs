@@ -157,7 +157,7 @@ public class PlayerMoney : MonoBehaviour
         {
             // Display the player's current money
             // on the Game Over screen.
-            gameOverMoneyText.text = currentMoney.ToString();
+            gameOverMoneyText.text = $"Coins Collected: {currentMoney}";
         }
     }
 }

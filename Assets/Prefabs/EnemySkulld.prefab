@@ -140,8 +140,9 @@ MonoBehaviour:
   playerExperience: {fileID: 0}
   playerMoney: {fileID: 0}
   playerKills: {fileID: 0}
-  coinPrefab: {fileID: 5612716690806517058, guid: b4a1302468ac2b240b964808c28c07ee, type: 3}
-  coinsToDrop: 1
+  pickupPrefab:
+  - {fileID: 5612716690806517058, guid: b4a1302468ac2b240b964808c28c07ee, type: 3}
+  - {fileID: 5612716690806517058, guid: b4a1302468ac2b240b964808c28c07ee, type: 3}
   coinDropChance: 0.5
   coinSpreadRadius: 0.5
   spriteRenderer: {fileID: 0}

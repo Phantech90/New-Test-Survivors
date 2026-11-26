@@ -14,6 +14,7 @@ public class CopySlider : MonoBehaviour
     void Update()
     {
         if (slider != null && sliderToMimic != null)
+            slider.maxValue = sliderToMimic.maxValue;
             slider.value = sliderToMimic.value;
     }
 }

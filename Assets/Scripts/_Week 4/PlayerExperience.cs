@@ -17,7 +17,6 @@ public class PlayerExperience : MonoBehaviour
     [Header("Level UI")]
     public TextMeshProUGUI levelText;
     public bool useLevelText = true;
-    public LevelUpMenu levelUpMenu;
 
     [Header("Debug")]
     public bool enableDebugKeys = true;
@@ -27,11 +26,13 @@ public class PlayerExperience : MonoBehaviour
     [Header("Game Over UI")]
     public TextMeshProUGUI gameOverLevelText;
 
+    [Header("Player References")]
+    public PlayerMovement player;
+
     private void Start()
     {
-        levelUpMenu = GameObject.Find("GameManager").GetComponent<LevelUpMenu>();
-        if (levelUpMenu == null)
-            Debug.LogError("No Level up Menu assigned!");
+        player = GetComponent<PlayerMovement>();
+
         // Call the function that sets up the XP slider.
         SetupXpSlider();
 
@@ -113,7 +114,7 @@ public class PlayerExperience : MonoBehaviour
 
 
         // Increase the XP required for the next level by 25.
-        xpToNextLevel += 25;
+        xpToNextLevel += 40;
 
 
         // Check whether the player still has enough XP to level up again.
@@ -124,11 +125,22 @@ public class PlayerExperience : MonoBehaviour
         {
             LevelUp();
         }
-        if (levelUpMenu != null)
+
+        // Check to see if the player has every weapon
+        bool fullyStrapped = true;
+        for (int i = 0; i < player.hasWeapon.Length; i++)
         {
-            levelUpMenu.levelsToProcess++;
-            levelUpMenu.EnableMenu();
+            if (!player.hasWeapon[i])
+            {
+                fullyStrapped = false;
+                break;
+            }
         }
+        if (!fullyStrapped)
+        {
+            player.AddWeapon(level);
+        }
+
         // Call the function that updates the XP UI.
         UpdateXpUI();
 
@@ -194,7 +206,7 @@ public class PlayerExperience : MonoBehaviour
         // If it exists, display the level reached on the Game Over screen.
         if (gameOverLevelText != null)
         {
-            gameOverLevelText.text = level.ToString();
+            gameOverLevelText.text = $"Final Level: {level}";
         }
 
     }
