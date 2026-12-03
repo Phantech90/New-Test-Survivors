@@ -109,7 +109,7 @@ public class SingleMeleeAutoAttack : MonoBehaviour
         attackTimer -= Time.deltaTime;
 
         // When the timer reaches 0, attack and reset the timer.
-        if (attackTimer <= 0f && Mouse.current.rightButton.isPressed)
+        if (attackTimer <= 0f && Mouse.current.leftButton.isPressed)
         {
             // Call the Attack function.
             Attack();

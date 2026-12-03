@@ -729,8 +729,12 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 732276342429816324, guid: 5321946108876674e969b3bfb89c0b53, type: 3}
+      propertyPath: damage
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 732276342429816324, guid: 5321946108876674e969b3bfb89c0b53, type: 3}
       propertyPath: cooldown
-      value: 1.25
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 732276342429816324, guid: 5321946108876674e969b3bfb89c0b53, type: 3}
       propertyPath: slashOffsetX
@@ -859,6 +863,10 @@ PrefabInstance:
     - target: {fileID: 5232989873491534599, guid: 5321946108876674e969b3bfb89c0b53, type: 3}
       propertyPath: m_SortingOrder
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5378132046378179451, guid: 5321946108876674e969b3bfb89c0b53, type: 3}
+      propertyPath: cooldown
+      value: 0.95
       objectReference: {fileID: 0}
     - target: {fileID: 5665016833282624604, guid: 5321946108876674e969b3bfb89c0b53, type: 3}
       propertyPath: m_Interpolate

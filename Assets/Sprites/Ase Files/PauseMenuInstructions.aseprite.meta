@@ -125,7 +125,7 @@ ScriptedImporter:
   animatedSpriteImportData:
   - name: PauseMenuInstructions
     originalName: 
-    pivot: {x: 0.5273973, y: -0.3470588}
+    pivot: {x: 1.6896552, y: -0.40410957}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -133,8 +133,8 @@ ScriptedImporter:
       serializedVersion: 2
       x: 4
       y: 4
-      width: 146
-      height: 170
+      width: 145
+      height: 146
     spriteID: e4f4ba6852a18d24e99023e23b9168bb
     spriteBone: []
     spriteOutline: []
@@ -162,10 +162,10 @@ ScriptedImporter:
       frameIndex: 0
       additiveSortOrder: 0
       cellRect:
-        x: 179
+        x: 11
         y: 59
-        width: 146
-        height: 170
+        width: 145
+        height: 146
       spriteId: e4f4ba6852a18d24e99023e23b9168bb
     linkedCells: []
     parentIndex: -1

@@ -333,7 +333,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5a72a0579e2e0ea44b45900aaa9d8e55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  maxHP: 35
+  maxHP: 28
   currentHP: 0
   xpReward: 5
   moneyReward: 1
@@ -353,6 +353,7 @@ MonoBehaviour:
   audioSource: {fileID: 2213510426136361185}
   hitSound: {fileID: 8300000, guid: 0f0f94a29e206344785f58f4836ef0dc, type: 3}
   deathSound: {fileID: 8300000, guid: 5323c2602ad90934f87b3b6526457e5b, type: 3}
+  deathSource: {fileID: 0}
   onDie:
     m_PersistentCalls:
       m_Calls:
