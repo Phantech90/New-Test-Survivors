@@ -1,0 +1,1456 @@
+fileFormatVersion: 2
+guid: 88768dd72b4d7d142bd02ae23fab1857
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1861295693703529154
+    second: StartMenu_0
+  - first:
+      213: 5438353645726694902
+    second: StartMenu_1
+  - first:
+      213: 3544002832359069916
+    second: StartMenu_2
+  - first:
+      213: -3039208792826366266
+    second: StartMenu_3
+  - first:
+      213: 7921190636010016859
+    second: StartMenu_4
+  - first:
+      213: 3562213386920148617
+    second: StartMenu_5
+  - first:
+      213: 8733224427104933656
+    second: StartMenu_6
+  - first:
+      213: 3292863317904225397
+    second: StartMenu_7
+  - first:
+      213: -9176729867787177521
+    second: StartMenu_8
+  - first:
+      213: -3446104177895093228
+    second: StartMenu_9
+  - first:
+      213: -2622476150692382986
+    second: StartMenu_10
+  - first:
+      213: 4423586040734266016
+    second: StartMenu_11
+  - first:
+      213: -146077376017955545
+    second: StartMenu_12
+  - first:
+      213: -8586102947595014314
+    second: StartMenu_13
+  - first:
+      213: 2421238265203134418
+    second: StartMenu_14
+  - first:
+      213: 5837554113909508411
+    second: StartMenu_15
+  - first:
+      213: -2782473490672283591
+    second: StartMenu_16
+  - first:
+      213: 1953854368385466405
+    second: StartMenu_17
+  - first:
+      213: 7412221907052481387
+    second: StartMenu_18
+  - first:
+      213: 5947035250765621000
+    second: StartMenu_19
+  - first:
+      213: -3534982737015563905
+    second: StartMenu_20
+  - first:
+      213: 8891251885501734822
+    second: StartMenu_21
+  - first:
+      213: -8405304693755261025
+    second: StartMenu_22
+  - first:
+      213: -4286018286938106449
+    second: StartMenu_23
+  - first:
+      213: 803223847266778837
+    second: StartMenu_24
+  - first:
+      213: 7418820067944202838
+    second: StartMenu_25
+  - first:
+      213: -2813521571461339458
+    second: StartMenu_26
+  - first:
+      213: 5934395034744832179
+    second: StartMenu_27
+  - first:
+      213: 7008650947145149170
+    second: StartMenu_28
+  - first:
+      213: -3229706883781036636
+    second: StartMenu_29
+  - first:
+      213: -7655808134415638905
+    second: StartMenu_30
+  - first:
+      213: 3202632678798853792
+    second: StartMenu_31
+  - first:
+      213: -1917040467211096777
+    second: StartMenu_32
+  - first:
+      213: -8418637767686538640
+    second: StartMenu_33
+  - first:
+      213: -3662165327961152131
+    second: StartMenu_34
+  - first:
+      213: -2761982173384719477
+    second: StartMenu_35
+  - first:
+      213: -8220053538100017191
+    second: StartMenu_36
+  - first:
+      213: 4228098115085208609
+    second: StartMenu_37
+  - first:
+      213: -5651295217026678933
+    second: StartMenu_38
+  - first:
+      213: 742004435837837354
+    second: StartMenu_39
+  - first:
+      213: -2663823282094255986
+    second: StartMenu_40
+  - first:
+      213: -6587355958658842536
+    second: StartMenu_41
+  - first:
+      213: 5692538149430227006
+    second: StartMenu_42
+  - first:
+      213: -7820846812845411515
+    second: StartMenu_43
+  - first:
+      213: 7658527492798618520
+    second: StartMenu_44
+  - first:
+      213: -5326636529909558409
+    second: StartMenu_45
+  - first:
+      213: -6559669379444537505
+    second: StartMenu_46
+  - first:
+      213: 6478396488797673632
+    second: StartMenu_47
+  - first:
+      213: -2431253930479022353
+    second: StartMenu_48
+  - first:
+      213: -3239694315626341258
+    second: StartMenu_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: StartMenu_0
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 262
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d36da9d695b26e0800000000000000
+      internalID: -1861295693703529154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_1
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 262
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd7d70c3d9e87b40800000000000000
+      internalID: 5438353645726694902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_2
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 262
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd89db19cc3de2130800000000000000
+      internalID: 3544002832359069916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_3
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 262
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6375194bf82d5d0800000000000000
+      internalID: -3039208792826366266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 262
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5017894ae8bded60800000000000000
+      internalID: 7921190636010016859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_5
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 262
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e3485b3368f6130800000000000000
+      internalID: 3562213386920148617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_6
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 262
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8179a598855a23970800000000000000
+      internalID: 8733224427104933656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_7
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 262
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5747895cdb992bd20800000000000000
+      internalID: 3292863317904225397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_8
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 185
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc1f3de3ec4b5a080800000000000000
+      internalID: -9176729867787177521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_9
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 223
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41cc299228afc20d0800000000000000
+      internalID: -3446104177895093228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_10
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 185
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6fb0ed5d71b9bd0800000000000000
+      internalID: -2622476150692382986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_11
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 185
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2b75f111cb36d30800000000000000
+      internalID: 4423586040734266016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_12
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 185
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7258ab4866709fdf0800000000000000
+      internalID: -146077376017955545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_13
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 181
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f2aab3cd808d880800000000000000
+      internalID: -8586102947595014314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_14
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 223
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df040abf57f99120800000000000000
+      internalID: 2421238265203134418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_15
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 185
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3942b4b988230150800000000000000
+      internalID: 5837554113909508411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_16
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 152
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93099873a1ba269d0800000000000000
+      internalID: -2782473490672283591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_17
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 152
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5200672323c7d1b10800000000000000
+      internalID: 1953854368385466405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_18
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 152
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b4b368d808dd660800000000000000
+      internalID: 7412221907052481387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_19
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 152
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8076c944d0d188250800000000000000
+      internalID: 5947035250765621000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_20
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 152
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f799c090ee731fec0800000000000000
+      internalID: -3534982737015563905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_21
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 152
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af5ad36b72146b70800000000000000
+      internalID: 8891251885501734822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_22
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 152
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f4bcb0aeb5a5b80800000000000000
+      internalID: -8405304693755261025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_23
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 147
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5d93a83110584c0800000000000000
+      internalID: -4286018286938106449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_24
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 137
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de757b55df952b00800000000000000
+      internalID: 803223847266778837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_25
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 163
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6528a529b81f4f660800000000000000
+      internalID: 7418820067944202838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_26
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 163
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6e525990d54f8d0800000000000000
+      internalID: -2813521571461339458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_27
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 160
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0cec2a7d43b5250800000000000000
+      internalID: 5934395034744832179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_28
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 156
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2faaa4b27eab34160800000000000000
+      internalID: 7008650947145149170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_29
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 134
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5f89f63b6cd23d0800000000000000
+      internalID: -3229706883781036636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_30
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 134
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e1c9f501b11c590800000000000000
+      internalID: -7655808134415638905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_31
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 134
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a60dddf379027c20800000000000000
+      internalID: 3202632678798853792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_32
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 56
+        width: 59
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d65db1add4565e0800000000000000
+      internalID: -1917040467211096777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_33
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 103
+        width: 76
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a3b5cdd8dfa2b80800000000000000
+      internalID: -8418637767686538640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_34
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 111
+        width: 23
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75af1689006d2dc0800000000000000
+      internalID: -3662165327961152131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_35
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 148
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83417fc8d77ba9d0800000000000000
+      internalID: -2761982173384719477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_36
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 116
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d70bdadbd08ced80800000000000000
+      internalID: -8220053538100017191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_37
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 116
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c072195d83daa30800000000000000
+      internalID: 4228098115085208609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_38
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 116
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6fb24421f09291b0800000000000000
+      internalID: -5651295217026678933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_39
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 116
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20e0e36a112c4a00800000000000000
+      internalID: 742004435837837354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_40
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 116
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e805b56a6d2380bd0800000000000000
+      internalID: -2663823282094255986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_41
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 116
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850461b28a20594a0800000000000000
+      internalID: -6587355958658842536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_42
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 116
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e30f52b5945fffe40800000000000000
+      internalID: 5692538149430227006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_43
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 99
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5437a95a245c67390800000000000000
+      internalID: -7820846812845411515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_44
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 85
+        width: 32
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b13d69d2e884a60800000000000000
+      internalID: 7658527492798618520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_45
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 42
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7731f1b3c4cf316b0800000000000000
+      internalID: -5326636529909558409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_46
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 41
+        width: 20
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57833a347f57f4a0800000000000000
+      internalID: -6559669379444537505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_47
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 96
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a85ce45843e7e950800000000000000
+      internalID: 6478396488797673632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_48
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 38
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee860b7e63724ed0800000000000000
+      internalID: -2431253930479022353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartMenu_49
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 38
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c5d304f2b4a03d0800000000000000
+      internalID: -3239694315626341258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      StartMenu_0: -1861295693703529154
+      StartMenu_1: 5438353645726694902
+      StartMenu_10: -2622476150692382986
+      StartMenu_11: 4423586040734266016
+      StartMenu_12: -146077376017955545
+      StartMenu_13: -8586102947595014314
+      StartMenu_14: 2421238265203134418
+      StartMenu_15: 5837554113909508411
+      StartMenu_16: -2782473490672283591
+      StartMenu_17: 1953854368385466405
+      StartMenu_18: 7412221907052481387
+      StartMenu_19: 5947035250765621000
+      StartMenu_2: 3544002832359069916
+      StartMenu_20: -3534982737015563905
+      StartMenu_21: 8891251885501734822
+      StartMenu_22: -8405304693755261025
+      StartMenu_23: -4286018286938106449
+      StartMenu_24: 803223847266778837
+      StartMenu_25: 7418820067944202838
+      StartMenu_26: -2813521571461339458
+      StartMenu_27: 5934395034744832179
+      StartMenu_28: 7008650947145149170
+      StartMenu_29: -3229706883781036636
+      StartMenu_3: -3039208792826366266
+      StartMenu_30: -7655808134415638905
+      StartMenu_31: 3202632678798853792
+      StartMenu_32: -1917040467211096777
+      StartMenu_33: -8418637767686538640
+      StartMenu_34: -3662165327961152131
+      StartMenu_35: -2761982173384719477
+      StartMenu_36: -8220053538100017191
+      StartMenu_37: 4228098115085208609
+      StartMenu_38: -5651295217026678933
+      StartMenu_39: 742004435837837354
+      StartMenu_4: 7921190636010016859
+      StartMenu_40: -2663823282094255986
+      StartMenu_41: -6587355958658842536
+      StartMenu_42: 5692538149430227006
+      StartMenu_43: -7820846812845411515
+      StartMenu_44: 7658527492798618520
+      StartMenu_45: -5326636529909558409
+      StartMenu_46: -6559669379444537505
+      StartMenu_47: 6478396488797673632
+      StartMenu_48: -2431253930479022353
+      StartMenu_49: -3239694315626341258
+      StartMenu_5: 3562213386920148617
+      StartMenu_6: 8733224427104933656
+      StartMenu_7: 3292863317904225397
+      StartMenu_8: -9176729867787177521
+      StartMenu_9: -3446104177895093228
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

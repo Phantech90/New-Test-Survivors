@@ -151,7 +151,7 @@ MonoBehaviour:
   flashDuration: 0.1
   audioSource: {fileID: 185526368708581217}
   hitSound: {fileID: 8300000, guid: 3d13944b9e8312b48b0ad308447726f2, type: 3}
-  deathSound: {fileID: 8300000, guid: c2e2d0c087efe784087d7590a9c38b8c, type: 3}
+  deathSound: {fileID: 8300000, guid: 0f0f94a29e206344785f58f4836ef0dc, type: 3}
   onDie:
     m_PersistentCalls:
       m_Calls: []

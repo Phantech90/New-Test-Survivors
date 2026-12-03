@@ -13,10 +13,13 @@ public class PlayerExperience : MonoBehaviour
     [Header("XP UI")]
     public Slider xpSlider;
     public bool useXpSlider = true;
+    public Animator pauseMenuAnimator;
 
     [Header("Level UI")]
     public TextMeshProUGUI levelText;
     public bool useLevelText = true;
+    public Animator music;
+    public Animator popups;
 
     [Header("Debug")]
     public bool enableDebugKeys = true;
@@ -45,7 +48,7 @@ public class PlayerExperience : MonoBehaviour
         // Call the function that updates the Level UI.
         UpdateLevelUI();
 
-
+        pauseMenuAnimator.SetInteger("Level", level);
         // Print the player's starting level and XP to the Console.
         Debug.Log($"player starting level is {level}");
         
@@ -111,10 +114,11 @@ public class PlayerExperience : MonoBehaviour
         // Call the function that updates the Level UI.
         UpdateLevelUI();
 
-
+        music.SetTrigger("LevelUp");
+        popups.SetTrigger("Next");
 
         // Increase the XP required for the next level by 25.
-        xpToNextLevel += 40;
+        xpToNextLevel += 35;
 
 
         // Check whether the player still has enough XP to level up again.
@@ -139,6 +143,7 @@ public class PlayerExperience : MonoBehaviour
         if (!fullyStrapped)
         {
             player.AddWeapon(level);
+            pauseMenuAnimator.SetInteger("Level", level);
         }
 
         // Call the function that updates the XP UI.

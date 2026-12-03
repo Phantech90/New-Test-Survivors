@@ -27,7 +27,7 @@ public class PlayerMovement : MonoBehaviour
 
     [Header("Audio")]
     public AudioSource audioSource;
-    public AudioClip footstepSounds;
+    public AudioClip dash;
 
     [Header("Cooldown")]
     public float dashCooldown = 4f;
@@ -142,6 +142,7 @@ public class PlayerMovement : MonoBehaviour
             dashLengthTime = dashLength;
             dashing = true;
             fireDash = true;
+            audioSource.PlayOneShot(dash);
         }
     }
 
@@ -232,27 +233,6 @@ public class PlayerMovement : MonoBehaviour
         hasWeapon[weapon] = true;
         weaponVisuals[weapon].weaponSprite.enabled = hasWeapon[weapon];
         weaponVisuals[weapon].weaponAnimator.enabled = hasWeapon[weapon];
-    }
-
-    /// <summary>
-    /// Checks if footsteps are already playing, 
-    /// if it is, return.
-    /// if not, plays a footstep sound effect
-    /// </summary>
-    public void PlayFootstepSound()
-    {
-        if (audioSource.isPlaying)
-        {
-            if (audioSource.clip.Equals(footstepSounds))
-            {
-                return;
-            }
-        }
-        else if (audioSource != null && footstepSounds != null)
-        {
-            audioSource.PlayOneShot(footstepSounds);
-        }
-        else return;
     }
 
     public void CheckAttacksForIdle()

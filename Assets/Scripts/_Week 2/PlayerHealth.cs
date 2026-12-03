@@ -45,6 +45,7 @@ public class PlayerHealth : MonoBehaviour
     [Header("References")]
     public PlayerMovement movement;
     public SingleMeleeAutoAttack meleeAutoAttack;
+    public ProjectileAttack projectileAttack;
     public GameManager gameManager;
 
     [Header("Debug")]
@@ -80,6 +81,11 @@ public class PlayerHealth : MonoBehaviour
         {
             meleeAutoAttack = GetComponent<SingleMeleeAutoAttack>();
         }
+
+        if (projectileAttack == null)
+        {
+            projectileAttack = GetComponent<ProjectileAttack>();
+        }    
 
         if (spriteRenderer == null)
         {
@@ -347,6 +353,12 @@ public class PlayerHealth : MonoBehaviour
         {
             meleeAutoAttack.attacksEnabled = false;
             meleeAutoAttack.enabled = false;
+        }
+
+        if (disableAttackOnDeath == true && projectileAttack != null)
+        {
+            projectileAttack.attacksEnabled = false;
+            projectileAttack.enabled = false;
         }
 
         if (useDeathAnimation == true && animator != null)

@@ -148,7 +148,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54792a63450a3514db8ce19575f47911, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealthTouchEffect
-  healthChange: 5
+  healthChange: 15
   destroyAfterTouch: 1
   audioSource: {fileID: 0}
   touchSound: {fileID: 0}

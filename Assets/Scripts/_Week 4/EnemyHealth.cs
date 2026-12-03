@@ -37,6 +37,7 @@ public class EnemyHealth : MonoBehaviour
     public AudioSource audioSource;
     public AudioClip hitSound;
     public AudioClip deathSound;
+    public AudioSource deathSource;
 
     [Header("Death Event")]
     public UnityEvent onDie;
@@ -82,6 +83,8 @@ public class EnemyHealth : MonoBehaviour
         // If it is, find the PlayerKills component in the scene.
         if (playerKills  == null) 
             playerKills = FindAnyObjectByType<PlayerKills>();
+        if (deathSource == null)
+            deathSource = GameObject.Find("GameManager").GetComponent<AudioSource>();
     }
 
     private void Start()
@@ -153,6 +156,7 @@ public class EnemyHealth : MonoBehaviour
         // If it is, call the Die function.
         if (currentHP <= 0)
         {
+            PlayDeathSound();
             Die();
         }
 
@@ -223,8 +227,6 @@ public class EnemyHealth : MonoBehaviour
         // Call the function that drops coins.
         DropCoins();
 
-        // Call the function that plays the death sound.
-        PlayDeathSound();
 
         // Invoke any functions connected to the On Die event in the Inspector.
         // We will look at how UnityEvents work in more detail in later weeks.
@@ -299,9 +301,10 @@ public class EnemyHealth : MonoBehaviour
     {
         // Check that both audioSource and deathSound are not null.
         // If they exist, play deathSound using the AudioSource.
-        if (audioSource != null && deathSound != null)
+        if (playerKills != null && deathSound != null)
         {
-            audioSource.PlayOneShot(deathSound);
+            deathSource.pitch = audioSource.pitch - .15f;
+            deathSource.PlayOneShot(deathSound);
         }
     }
 }

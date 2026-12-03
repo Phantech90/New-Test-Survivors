@@ -8,13 +8,15 @@ public class PauseMenu : MonoBehaviour
 
     [Header("Pause Menu")]
     public GameObject pauseMenu;
+    public Animator pauseAnimator;
 
     public bool isPaused = false;
 
     private void Start()
     {
         // Hide the pause menu when the game starts.
-        pauseMenu.SetActive(false);
+        // pauseMenu.SetActive(false);
+        pauseAnimator.SetBool("Pause", false);
     }
     private void Update()
     {
@@ -42,7 +44,8 @@ public class PauseMenu : MonoBehaviour
 
 
         // Show the pause menu.
-        pauseMenu.SetActive(true);
+        // pauseMenu.SetActive(true);
+        pauseAnimator.SetBool("Pause", true);
 
 
 
@@ -63,7 +66,8 @@ public class PauseMenu : MonoBehaviour
 
 
         // Hide the pause menu.
-        pauseMenu.SetActive(false);
+        pauseAnimator.SetBool("Pause", false);
+        // pauseMenu.SetActive(false);
 
 
 
