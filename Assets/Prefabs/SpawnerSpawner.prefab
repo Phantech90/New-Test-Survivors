@@ -300,7 +300,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
   enemyPrefab:
   - {fileID: 7084832440972944458, guid: 3b6768083e1b19b4b88038de167dcc40, type: 3}
-  spawnInterval: 16
+  spawnInterval: 12
   spawnRadius: 12.5
   animator: {fileID: 4246964604721713052}
   playIdleAnimationOnStart: 0
@@ -350,6 +350,7 @@ MonoBehaviour:
   audioSource: {fileID: 3460540181480415754}
   hitSound: {fileID: 0}
   deathSound: {fileID: 0}
+  deathSource: {fileID: 0}
   onDie:
     m_PersistentCalls:
       m_Calls:

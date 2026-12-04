@@ -114,7 +114,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 96c1a0b3772b27a4c9d9b2525f387f5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyChase
-  moveSpeed: 5
+  moveSpeed: 4
   target: {fileID: 0}
   animator: {fileID: 0}
   isMovingParameter: isMoving
@@ -152,6 +152,7 @@ MonoBehaviour:
   audioSource: {fileID: 8368691035302418549}
   hitSound: {fileID: 8300000, guid: 3d13944b9e8312b48b0ad308447726f2, type: 3}
   deathSound: {fileID: 8300000, guid: 0f0f94a29e206344785f58f4836ef0dc, type: 3}
+  deathSource: {fileID: 0}
   onDie:
     m_PersistentCalls:
       m_Calls: []
@@ -173,7 +174,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyDamageOnTouch
   contactDamage: 1
   applyKnockback: 1
-  knockbackDistance: 0.2
+  knockbackDistance: 1
   audioSource: {fileID: 8368691035302418549}
   hitSound: {fileID: 8300000, guid: 3d13944b9e8312b48b0ad308447726f2, type: 3}
   hitSoundVolume: 1
@@ -372,7 +373,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_Sprite: {fileID: 2767055705637845850, guid: f002c54ddfa479244a078b185da6f7ac, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
